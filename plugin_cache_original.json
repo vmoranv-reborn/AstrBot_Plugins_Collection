@@ -271,8 +271,8 @@
       "禁漫"
     ],
     "social_link": "https://github.com/GEMILUXVII",
-    "stars": 321,
-    "updated_at": "2026-12-10T06:48:43Z",
+    "stars": 322,
+    "updated_at": "2026-12-12T03:36:18Z",
     "version": "v2.7.6",
     "logo": "https://raw.githubusercontent.com/GEMILUXVII/astrbot_plugin_jm_cosmos/main/logo.png"
   },
@@ -551,7 +551,7 @@
     "social_link": "",
     "stars": 1,
     "updated_at": "2026-11-17T08:20:04Z",
-    "version": "v0.11.2",
+    "version": "v0.11.3",
     "logo": "https://raw.githubusercontent.com/XTsat/astrbot_plugin_comic_parser/main/logo.png"
   }
 }
