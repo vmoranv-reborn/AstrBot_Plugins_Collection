@@ -438,5 +438,20 @@
       "漫画"
     ],
     "social_link": ""
+  },
+  "jm_pica____": {
+    "name": "astrbot_plugin_jm-and-pica",
+    "display_name": "jm和pica集合插件",
+    "desc": "为 AstrBot 提供 JMComic 与哔咔（PicACG）搜索、排行榜、详情查询、漫画下载以及 PDF/ZIP 文件发送功能",
+    "author": "ADASTRA888",
+    "repo": "https://github.com/AdAstra888/astrbot-jm",
+    "tags": [
+      "JM",
+      "PICA",
+      "NSFW",
+      "色情",
+      "成人"
+    ],
+    "social_link": "https://github.com/AdAstra888"
   }
 }
