@@ -24,8 +24,8 @@
       "pixiv"
     ],
     "social_link": "https://github.com/vmoranv-reborn",
-    "stars": 71,
-    "updated_at": "2026-12-23T16:30:51Z",
+    "stars": 72,
+    "updated_at": "2026-12-24T11:11:05Z",
     "version": "1.7.6",
     "logo": "https://raw.githubusercontent.com/vmoranv-reborn/astrbot_plugin_pixiv_reborn/main/logo.png"
   },
@@ -210,7 +210,7 @@
     "social_link": "",
     "stars": 11,
     "updated_at": "2026-12-10T08:20:30Z",
-    "version": "v1.5.4",
+    "version": "v1.5.5",
     "logo": "https://raw.githubusercontent.com/Foolllll-J/astrbot_plugin_soushuba/master/logo.png"
   },
   "astrbot_plugin_sexcom": {
